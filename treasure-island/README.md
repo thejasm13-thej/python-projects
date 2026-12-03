@@ -8,6 +8,8 @@ A text-based adventure game where your choices decide whether you find the treas
 2. Run the game:
 3. Read each situation and type your choice when prompted.
 
+▶️ Play online: https://thejasm13-thej.github.io/python-projects/treasure-island/
+
 ## What I practised
 
 - `if / elif / else` statements
