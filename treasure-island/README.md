@@ -8,8 +8,6 @@ A text-based adventure game where your choices decide whether you find the treas
 2. Run the game:
 3. Read each situation and type your choice when prompted.
 
-▶️ Play online: https://colab.research.google.com/drive/1CqJDnE-VagU3LgznDq57KbNOA31msEu1?usp=sharing
-
 ## What I practised
 
 - `if / elif / else` statements
